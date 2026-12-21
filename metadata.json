@@ -1,0 +1,8 @@
+{
+  "name": "Dinosaur Reward Certificate Maker",
+  "description": "Customize dino mascots, awards, student names & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
